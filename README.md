@@ -1,5 +1,7 @@
 # FormFill Broker
 
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 An isolated browser API: Chromium runs in a locked-down container and a small
 FastAPI service drives it over CDP, so an agent can fill web forms without ever
 holding the browser session itself. It also ships an MCP (stdio) server, so any
