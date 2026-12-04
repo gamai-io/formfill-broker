@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets and local config
+.env
+.env.*
+*.token
+*_tokens.json
+mail_accounts.json
+accounts.json
+
+# Runtime artifacts
+*.log
+evidence/*.png
+db/*.sqlite3
+*.sqlite3
+*.db
+ff_uploads/
