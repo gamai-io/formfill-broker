@@ -1,6 +1,7 @@
 # FormFill Broker
 
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+<!-- mcp-name: io.github.gamai-io/formfill-broker -->
 
 An isolated browser API: Chromium runs in a locked-down container and a small
 FastAPI service drives it over CDP, so an agent can fill web forms without ever

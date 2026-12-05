@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "formfill-broker"
+version = "0.1.2"
+description = "Isolated browser for form filling, with a stdio MCP server over open/fill/verify/OTP"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Renato Šuster", email = "renato@gamatrade.ba"}]
+keywords = ["mcp", "browser", "forms", "automation", "cdp"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Internet :: WWW/HTTP :: Browsers",
+  "Topic :: Software Development :: Testing",
+]
+# the MCP server is stdlib only; the broker service needs the extra below
+dependencies = []
+
+[project.optional-dependencies]
+broker = ["fastapi==0.115.6", "uvicorn[standard]==0.34.0", "playwright==1.63.0"]
+
+[project.scripts]
+formfill-mcp = "mcp_server:main"
+
+[project.urls]
+Repository = "https://github.com/gamai-io/formfill-broker"
+Issues = "https://github.com/gamai-io/formfill-broker/issues"
+
+[tool.setuptools]
+py-modules = ["mcp_server"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]

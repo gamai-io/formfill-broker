@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.renatoschust-dot/formfill-broker",
+  "title": "FormFill Broker",
+  "description": "Isolated browser for form filling: open, snapshot, fill, verify and read OTP, with evidence.",
+  "repository": {
+    "url": "https://github.com/gamai-io/formfill-broker",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "formfill-broker",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FF_BROKER_URL",
+          "description": "Base URL of the running FormFill broker service that drives Chromium.",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string",
+          "default": "http://127.0.0.1:8030"
+        }
+      ]
+    }
+  ]
+}
