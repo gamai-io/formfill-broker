@@ -21,3 +21,7 @@ db/*.sqlite3
 *.sqlite3
 *.db
 ff_uploads/
+
+# build artifacts
+dist/
+build/
